@@ -12,7 +12,7 @@ onnxconverter-common==1.16.0
 numpy==2.5.4
 pillow==13.0.0
 # TripoSR's image encoder (ViT) and Depth Anything V2 are built through transformers.
-transformers==5.20.2
+transformers==5.25.0
 safetensors==0.8.0
 # TripoSR's vendored model code (scripts/archs/triposr).
 einops==0.8.2
